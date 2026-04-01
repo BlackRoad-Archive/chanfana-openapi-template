@@ -21,7 +21,7 @@
 		"zod": "3.25.67"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "0.12.20",
+		"@cloudflare/vitest-pool-workers": "0.14.0",
 		"@types/node": "24.12.0",
 		"eslint": "^9.39.4",
 		"prettier": "^3.7.4",
